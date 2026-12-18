@@ -10,7 +10,7 @@ Android library for sing-box.
 Gradle/JitPack consumers are unaffected — the build script automatically downloads the missing `libbox.aar` from the matching release during build:
 
 ```groovy
-implementation 'com.github.singbox-android:libbox:1.14.0'
+implementation 'com.github.singbox-android:libbox:1.14.10'
 ```
 
 > For maintainers: upload the new `libbox.aar` as a release asset (tag name = `build.gradle` version) **before** tagging a new version.
